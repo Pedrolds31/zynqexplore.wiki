@@ -20,5 +20,8 @@ Since my research topics are related either with Power Electronics or Control Th
 
 For this journey, I will mainly use the [PYNQ-Z2 Board](https://www.tul.com.tw/productspynq-z2.html)
 
+## Getting Started - Hello World
+
+After you have installed Vivado, lets run a "Hello World" to make sure the Software is correctly installed, as well as the Board is set to go. This is something I always advise, just to make sure you have everything running with standard examples, before you start developing your own application.
  
 
